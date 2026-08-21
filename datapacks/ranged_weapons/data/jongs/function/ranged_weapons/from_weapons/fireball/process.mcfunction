@@ -1,0 +1,6 @@
+execute positioned ~-0.5 ~-0.5 ~-0.5 if entity @e[dx=0,type=!#jongs:ranged_weapons/bullets_dont_target,tag=!jongs.ranged_weapons.shooter] positioned ~0.5 ~0.5 ~0.5 run return run function jongs:ranged_weapons/from_weapons/fireball/explosion
+execute unless loaded ^ ^ ^1 run return run function jongs:ranged_weapons/from_weapons/fireball/explosion
+execute unless block ^ ^ ^0.25 #jongs:ranged_weapons/dashable run return run function jongs:ranged_weapons/from_weapons/fireball/explosion
+scoreboard players remove @s jongs.ranged_weapons.hold 1
+execute if score @s jongs.ranged_weapons.hold matches 1.. positioned ^ ^ ^0.5 run return run function jongs:ranged_weapons/from_weapons/fireball/process
+execute positioned ^ ^ ^-9 run return run function jongs:ranged_weapons/from_weapons/fireball/explosion

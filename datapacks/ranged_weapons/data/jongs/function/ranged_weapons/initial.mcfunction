@@ -10,7 +10,5 @@ scoreboard objectives add jongs.ranged_weapons.x dummy
 scoreboard objectives add jongs.ranged_weapons.y dummy
 scoreboard objectives add jongs.ranged_weapons.z dummy
 scoreboard objectives add jongs.ranged_weapons.config dummy
-scoreboard players set #위력보정 jongs.ranged_weapons.config 90
-scoreboard players set #위력계산 jongs.ranged_weapons.config 105
 scoreboard players set #화염설치 jongs.ranged_weapons.config 1
 scoreboard players set #블록파괴 jongs.ranged_weapons.config 1

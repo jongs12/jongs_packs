@@ -89,7 +89,6 @@
   "yes": {
     "label": {
       "translate": "menu.multiplayerOptions.applyChanges",
-      "fallback": "Apply Changes",
       "color": "green"
     },
     "action": {

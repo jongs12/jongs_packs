@@ -19,4 +19,5 @@ execute as @e[distance=11..12,type=!#jongs:ranged_weapons/infinite_health,tag=!j
 execute as @e[distance=12..18,type=!#jongs:ranged_weapons/infinite_health,tag=!jongs.ranged_weapons.damaged] run function jongs:ranged_weapons/from_weapons/orbital_strike/damage {amount:0.1}
 tag @e[type=!#jongs:ranged_weapons/infinite_health,tag=jongs.ranged_weapons.damaged] remove jongs.ranged_weapons.damaged
 tag @a[tag=jongs.ranged_weapons.shooter,limit=1] remove jongs.ranged_weapons.shooter
+execute unless score #그리핑 jongs.ranged_weapons.y matches 0 run function jongs:ranged_weapons/from_weapons/grenade/destroy {amount:16}
 return run kill @s

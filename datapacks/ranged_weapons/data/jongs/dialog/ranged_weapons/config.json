@@ -1,0 +1,96 @@
+{
+  "type": "minecraft:multi_action",
+  "title": [
+    {
+      "text": "Ranged Weapons",
+      "bold": true,
+      "color": "#20FFFF"
+    },
+    {
+      "text": " by ",
+      "color": "#2030D0"
+    },
+    {
+      "text": "jongs",
+      "color": "#FFFF00"
+    },
+    {
+      "text": ": Config Menu",
+      "color": "#FFFFFF",
+      "bold": false
+    }
+  ],
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "text": "Tip: try\n",
+          "color": "dark_gray"
+        },
+        {
+          "text": "function jongs:ranged_weapons/player/toggle_infinite_ammo",
+          "color": "gray",
+          "underlined": true,
+          "click_event": {
+            "action": "copy_to_clipboard",
+            "value": "function jongs:ranged_weapons/player/toggle_infinite_ammo"
+          },
+          "hover_event": {
+            "action": "show_text",
+            "value": {
+              "translate": "chat.copy.click"
+            }
+          }
+        },
+        {
+          "text": "\nwhile holding a weapon.\n\n"
+        }
+      ],
+      "width": 300
+    }
+  ],
+  "can_close_with_escape": true,
+  "pause": true,
+  "after_action": "close",
+  "actions": [
+    {
+      "label": [
+        {
+          "text": "Enable",
+          "color": "green"
+        },
+        {
+          "text": " Griefing",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "run_command",
+        "command": "scoreboard players set #그리핑 jongs.ranged_weapons.y 1"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "Disable",
+          "color": "red"
+        },
+        {
+          "text": " Griefing",
+          "color": "white"
+        }
+      ],
+      "action": {
+        "type": "run_command",
+        "command": "scoreboard players set #그리핑 jongs.ranged_weapons.y 0"
+      }
+    }
+  ],
+  "columns": 2,
+  "exit_action": {
+    "label": {
+      "translate": "gui.cancel"
+    }
+  }
+}

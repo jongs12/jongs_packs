@@ -12,4 +12,6 @@ particle minecraft:gust_emitter_large ~2 ~-2 ~-2 0 0 0 1 1 force
 tag @e[type=!#jongs:ranged_weapons/bullets_dont_target,tag=!jongs.ranged_weapons.shooter,tag=jongs.ranged_weapons.do_not_target] remove jongs.ranged_weapons.do_not_target
 tag @a[tag=jongs.ranged_weapons.shooter,limit=1] remove jongs.ranged_weapons.shooter
 scoreboard players set #피해여부 jongs.ranged_weapons.click -1
+data modify storage jongs:ranged_weapons rocket.direct.amount set compute default integer jongs:ranged_weapons/destroy_power
+execute unless score #그리핑 jongs.ranged_weapons.y matches 0 run function jongs:ranged_weapons/from_weapons/grenade/destroy with storage jongs:ranged_weapons rocket.direct
 return run kill @s

@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:min",
+  "inputs": [
+    22,
+    {
+      "type": "minecraft:max",
+      "inputs": [
+        6,
+        {
+          "type": "minecraft:from_float",
+          "input": {
+            "type": "minecraft:ceil",
+            "input": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:length",
+                "inputs": [
+                  {
+                    "type": "minecraft:from_int",
+                    "input": {
+                      "type": "minecraft:score",
+                      "target": {
+                        "type": "fixed",
+                        "name": "#목표지점"
+                      },
+                      "score": "jongs.ranged_weapons.x"
+                    }
+                  },
+                  {
+                    "type": "minecraft:from_int",
+                    "input": {
+                      "type": "minecraft:score",
+                      "target": {
+                        "type": "fixed",
+                        "name": "#목표지점"
+                      },
+                      "score": "jongs.ranged_weapons.y"
+                    }
+                  },
+                  {
+                    "type": "minecraft:from_int",
+                    "input": {
+                      "type": "minecraft:score",
+                      "target": {
+                        "type": "fixed",
+                        "name": "#목표지점"
+                      },
+                      "score": "jongs.ranged_weapons.z"
+                    }
+                  }
+                ]
+              },
+              "right": 50.0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

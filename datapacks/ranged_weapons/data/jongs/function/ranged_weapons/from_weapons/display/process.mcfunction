@@ -3,4 +3,4 @@ execute unless loaded ^ ^ ^1 run return run function jongs:ranged_weapons/from_w
 execute unless block ^ ^ ^0.5 #jongs:ranged_weapons/dashable run return run function jongs:ranged_weapons/from_weapons/display/set_position
 scoreboard players remove @s jongs.ranged_weapons.hold 1
 execute if score @s jongs.ranged_weapons.hold matches 1.. positioned ^ ^ ^0.5 run return run function jongs:ranged_weapons/from_weapons/display/process
-execute positioned ^ ^ ^-3 run return run function jongs:ranged_weapons/from_weapons/display/set_position
+execute positioned ^ ^ ^-1 run return run function jongs:ranged_weapons/from_weapons/display/set_position

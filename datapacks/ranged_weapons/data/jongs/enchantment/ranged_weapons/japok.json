@@ -33,16 +33,7 @@
                 "per_level_above_first": 0.5
               },
               "create_fire": false,
-              "block_interaction": "tnt",
-              "small_particle": {
-                "type": "minecraft:mycelium"
-              },
-              "large_particle": {
-                "type": "minecraft:mycelium"
-              },
-              "sound": {
-                "sound_id": ""
-              }
+              "block_interaction": "tnt"
             },
             {
               "type": "minecraft:run_function",

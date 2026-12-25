@@ -24,9 +24,6 @@
       "minecraft:consumable": {
         "consume_seconds": 2147483647,
         "animation": "none",
-        "sound": {
-          "sound_id": ""
-        },
         "has_consume_particles": false
       },
       "minecraft:use_effects": {
